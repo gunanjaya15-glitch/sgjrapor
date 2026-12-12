@@ -1,5 +1,6 @@
 {
-  "updatedAt": "2026-12-12T05:32:34.680Z",
+  "updatedAt": 1797054437286,
+  "savedAtISO": "2026-12-12T05:47:17.286Z",
   "school": {
     "yayasan": "YAYASAN SUNAN GUNUNG JATI KOTA CIREBON",
     "namaSekolah": "PKBM SUNAN GUNUNG JATI KOTA CIREBON",
@@ -20,5 +21,385 @@
     "kepalaNip": "-",
     "tempatTanggal": "Cirebon, 20 Desember 2025"
   },
-  "students": []
+  "students": [
+    {
+      "id": "sample_paket_a",
+      "nama": "AHMAD FAUZAN",
+      "nisn": "0152345678",
+      "nis": "SGJ-A-001",
+      "tempatLahir": "Cirebon",
+      "tanggalLahir": "14 Mei 2015",
+      "jenisKelamin": "Laki-laki",
+      "agama": "Islam",
+      "anakKe": "2",
+      "telepon": "081234567890",
+      "alamat": "Penggung RT.03 RW.07 Kel. Kalijaga Kec. Harjamukti Kota Cirebon",
+      "kelas": "V",
+      "paket": "Paket A",
+      "fase": "C",
+      "sebagai": "Anak Kandung",
+      "sekolahAsal": "-",
+      "namaAyah": "SUTRISNO",
+      "namaIbu": "SITI AMINAH",
+      "pekerjaanAyah": "Wiraswasta",
+      "pekerjaanIbu": "Ibu Rumah Tangga",
+      "alamatOrtu": "Penggung RT.03 RW.07 Kel. Kalijaga Kec. Harjamukti Kota Cirebon",
+      "namaWali": "-",
+      "pekerjaanWali": "-",
+      "alamatWali": "-",
+      "tanggalDiterima": "14 Juli 2025",
+      "semester": "1 (Ganjil)",
+      "tahunPelajaran": "2025/2026",
+      "waliKelas": "Siti Rahmawati, S.Pd",
+      "nipWaliKelas": "-",
+      "sakit": 0,
+      "izin": 0,
+      "alpa": 0,
+      "catatanWali": "Pertahankan semangat belajar, kedisiplinan, dan keaktifan dalam setiap kegiatan pembelajaran di PKBM Sunan Gunung Jati.",
+      "ekskul": [
+        {
+          "nama": "Kewirausahaan & Komputer",
+          "predikat": "Baik",
+          "keterangan": "Aktif mengikuti praktik keterampilan mingguan."
+        },
+        {
+          "nama": "Kepramukaan / Kerohanian",
+          "predikat": "Baik",
+          "keterangan": "Menunjukkan sikap disiplin dan kerja sama yang baik."
+        }
+      ],
+      "grades": [
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Agama Islam dan Budi Pekerti",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Agama Islam dan Budi Pekerti Fase C serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Pancasila",
+          "nilai": 85,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Pancasila Fase C serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Bahasa Indonesia",
+          "nilai": 87,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Bahasa Indonesia Fase C serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Matematika",
+          "nilai": 84,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Matematika Fase C serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Jasmani Olahraga dan Kesehatan",
+          "nilai": 88,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Jasmani Olahraga dan Kesehatan Fase C serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Seni dan Budaya",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Seni dan Budaya Fase C serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Ilmu Pengetahuan Alam dan Sosial",
+          "nilai": 85,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Ilmu Pengetahuan Alam dan Sosial Fase C serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Bahasa Inggris",
+          "nilai": 84,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Bahasa Inggris Fase C serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
+          "name": "Pemberdayaan",
+          "nilai": 87,
+          "capaian": "Menunjukkan penguasaan capaian kompetensi pemberdayaan diri serta dimensi profil lulusan dengan baik."
+        },
+        {
+          "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
+          "name": "Keterampilan",
+          "nilai": 86,
+          "capaian": "Terampil mengaplikasikan karya keterampilan praktis sesuai minat dan kebutuhan sehari-hari."
+        },
+        {
+          "group": "Muatan Lokal",
+          "name": "Muatan Lokal (Bahasa Cirebon)",
+          "nilai": 85,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Muatan Lokal (Bahasa Cirebon) Fase C serta aktif dalam kegiatan belajar."
+        }
+      ]
+    },
+    {
+      "id": "sample_paket_b",
+      "nama": "DEWI LESTARI",
+      "nisn": "0118765432",
+      "nis": "SGJ-B-014",
+      "tempatLahir": "Cirebon",
+      "tanggalLahir": "22 Agustus 2011",
+      "jenisKelamin": "Perempuan",
+      "agama": "Islam",
+      "anakKe": "1",
+      "telepon": "085298765432",
+      "alamat": "Kalijaga Permai Blok B No. 12 Kec. Harjamukti Kota Cirebon",
+      "kelas": "VIII",
+      "paket": "Paket B",
+      "fase": "D",
+      "sebagai": "Anak Kandung",
+      "sekolahAsal": "-",
+      "namaAyah": "HENDRA WIJAYA",
+      "namaIbu": "NUNUNG NURJANAH",
+      "pekerjaanAyah": "Karyawan Swasta",
+      "pekerjaanIbu": "Pedagang",
+      "alamatOrtu": "Kalijaga Permai Blok B No. 12 Kec. Harjamukti Kota Cirebon",
+      "namaWali": "-",
+      "pekerjaanWali": "-",
+      "alamatWali": "-",
+      "tanggalDiterima": "14 Juli 2025",
+      "semester": "1 (Ganjil)",
+      "tahunPelajaran": "2025/2026",
+      "waliKelas": "Budi Santoso, S.Pd",
+      "nipWaliKelas": "-",
+      "sakit": 0,
+      "izin": 0,
+      "alpa": 0,
+      "catatanWali": "Pertahankan semangat belajar, kedisiplinan, dan keaktifan dalam setiap kegiatan pembelajaran di PKBM Sunan Gunung Jati.",
+      "ekskul": [
+        {
+          "nama": "Kewirausahaan & Komputer",
+          "predikat": "Baik",
+          "keterangan": "Aktif mengikuti praktik keterampilan mingguan."
+        },
+        {
+          "nama": "Kepramukaan / Kerohanian",
+          "predikat": "Baik",
+          "keterangan": "Menunjukkan sikap disiplin dan kerja sama yang baik."
+        }
+      ],
+      "grades": [
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Agama Islam dan Budi Pekerti",
+          "nilai": 87,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Agama Islam dan Budi Pekerti Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Pancasila",
+          "nilai": 85,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Pancasila Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Bahasa Indonesia",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Bahasa Indonesia Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Matematika",
+          "nilai": 83,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Matematika Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Ilmu Pengetahuan Alam",
+          "nilai": 84,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Ilmu Pengetahuan Alam Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Ilmu Pengetahuan Sosial",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Ilmu Pengetahuan Sosial Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Bahasa Inggris",
+          "nilai": 84,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Bahasa Inggris Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Jasmani Olahraga dan Kesehatan",
+          "nilai": 88,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Jasmani Olahraga dan Kesehatan Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Seni dan Budaya",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Seni dan Budaya Fase D serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
+          "name": "Pemberdayaan",
+          "nilai": 88,
+          "capaian": "Mampu mengembangkan potensi diri, kolaborasi sosial, dan nilai profil lulusan secara konsisten."
+        },
+        {
+          "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
+          "name": "Keterampilan",
+          "nilai": 87,
+          "capaian": "Mampu menyelesaikan praktik keterampilan vokasional dasar secara mandiri dan kreatif."
+        },
+        {
+          "group": "Muatan Lokal",
+          "name": "Muatan Lokal (Bahasa Cirebon)",
+          "nilai": 85,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Muatan Lokal (Bahasa Cirebon) Fase D serta aktif dalam kegiatan belajar."
+        }
+      ]
+    },
+    {
+      "id": "sample_paket_c",
+      "nama": "MUHAMMAD RIZKY PRATAMA",
+      "nisn": "0084567891",
+      "nis": "SGJ-C-027",
+      "tempatLahir": "Cirebon",
+      "tanggalLahir": "05 November 2008",
+      "jenisKelamin": "Laki-laki",
+      "agama": "Islam",
+      "anakKe": "1",
+      "telepon": "087712345678",
+      "alamat": "Jln. Jend. Sudirman Kel. Kalijaga Kec. Harjamukti Kota Cirebon",
+      "kelas": "XI",
+      "paket": "Paket C",
+      "fase": "F",
+      "sebagai": "Anak Kandung",
+      "sekolahAsal": "-",
+      "namaAyah": "AGUS SALIM",
+      "namaIbu": "RATNA SARI",
+      "pekerjaanAyah": "Pedagang",
+      "pekerjaanIbu": "Ibu Rumah Tangga",
+      "alamatOrtu": "Jln. Jend. Sudirman Kel. Kalijaga Kec. Harjamukti Kota Cirebon",
+      "namaWali": "-",
+      "pekerjaanWali": "-",
+      "alamatWali": "-",
+      "tanggalDiterima": "14 Juli 2025",
+      "semester": "1 (Ganjil)",
+      "tahunPelajaran": "2025/2026",
+      "waliKelas": "Dedi Supriyadi, S.Pd",
+      "nipWaliKelas": "-",
+      "sakit": 0,
+      "izin": 0,
+      "alpa": 0,
+      "catatanWali": "Pertahankan semangat belajar, kedisiplinan, dan keaktifan dalam setiap kegiatan pembelajaran di PKBM Sunan Gunung Jati.",
+      "ekskul": [
+        {
+          "nama": "Kewirausahaan & Komputer",
+          "predikat": "Baik",
+          "keterangan": "Aktif mengikuti praktik keterampilan mingguan."
+        },
+        {
+          "nama": "Kepramukaan / Kerohanian",
+          "predikat": "Baik",
+          "keterangan": "Menunjukkan sikap disiplin dan kerja sama yang baik."
+        }
+      ],
+      "grades": [
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Agama Islam dan Budi Pekerti",
+          "nilai": 88,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Agama Islam dan Budi Pekerti Fase F serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Pancasila",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Pancasila Fase F serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Bahasa Indonesia",
+          "nilai": 87,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Bahasa Indonesia Fase F serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Matematika",
+          "nilai": 84,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Matematika Fase F serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Bahasa Inggris",
+          "nilai": 85,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Bahasa Inggris Fase F serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Sejarah",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Sejarah Fase F serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Jasmani Olahraga dan Kesehatan",
+          "nilai": 88,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pendidikan Jasmani Olahraga dan Kesehatan Fase F serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Seni",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Seni Fase F serta aktif dalam kegiatan belajar."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Pilihan *)",
+          "name": "Ekonomi",
+          "nilai": 85,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Ekonomi Fase F serta aktif dalam kegiatan belajar.",
+          "editableName": true
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Pilihan *)",
+          "name": "Sosiologi",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Sosiologi Fase F serta aktif dalam kegiatan belajar.",
+          "editableName": true
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Pilihan *)",
+          "name": "Geografi",
+          "nilai": 85,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Geografi Fase F serta aktif dalam kegiatan belajar.",
+          "editableName": true
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Pilihan *)",
+          "name": "Informatika",
+          "nilai": 88,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Informatika Fase F serta aktif dalam kegiatan belajar.",
+          "editableName": true
+        },
+        {
+          "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
+          "name": "Pemberdayaan",
+          "nilai": 89,
+          "capaian": "Menunjukkan kepemimpinan, kemandirian belajar, dan penerapan dimensi profil lulusan yang sangat baik."
+        },
+        {
+          "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
+          "name": "Keterampilan",
+          "nilai": 88,
+          "capaian": "Menguasai keterampilan vokasional/kewirausahaan terapan serta siap berkontribusi di masyarakat."
+        },
+        {
+          "group": "Muatan Lokal",
+          "name": "Muatan Lokal (Bahasa Cirebon)",
+          "nilai": 86,
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Muatan Lokal (Bahasa Cirebon) Fase F serta aktif dalam kegiatan belajar."
+        }
+      ]
+    }
+  ]
 }
