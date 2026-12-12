@@ -1,0 +1,160 @@
+{
+  "updatedAt": "2026-12-12T05:32:28.837Z",
+  "school": {
+    "yayasan": "YAYASAN SUNAN GUNUNG JATI KOTA CIREBON",
+    "namaSekolah": "PKBM SUNAN GUNUNG JATI KOTA CIREBON",
+    "npsn": "P9945770",
+    "noAhu": "No. AHU -0002350/AH.01.12 Tahun 2019",
+    "skIjin": "421.9/4699/Disdik/2024",
+    "alamat": "Jln.Jend. Sudirman RT.03 RW.07 Penggung",
+    "kelurahan": "Kalijaga",
+    "kecamatan": "Harjamukti",
+    "kabupaten": "Kota Cirebon",
+    "provinsi": "Jawa Barat",
+    "kodePos": "45144",
+    "telepon": "-",
+    "website": "https://logopkbm.gt.tc",
+    "email": "pkbmsunangunungjaticirebon@gmail.com",
+    "logoUrl": "https://logopkbm.gt.tc/pkbm.jpg",
+    "kepalaNama": "GUNANJAYA, ST",
+    "kepalaNip": "-",
+    "tempatTanggal": "Cirebon, 20 Desember 2025"
+  },
+  "students": [
+    {
+      "id": "sample_paket_c",
+      "nama": "MUHAMMAD RIZKY PRATAMA",
+      "nisn": "0081122334",
+      "nis": "25003",
+      "kelas": "XI",
+      "paket": "Paket C",
+      "fase": "F",
+      "semester": "1 (Ganjil)",
+      "tahunPelajaran": "2025/2026",
+      "tempatLahir": "Cirebon",
+      "tanggalLahir": "05 November 2008",
+      "jenisKelamin": "Laki-laki",
+      "agama": "Islam",
+      "statusKeluarga": "Anak Kandung",
+      "anakKe": "1",
+      "alamat": "Penggung Selatan, Kec. Harjamukti, Kota Cirebon",
+      "telepon": "081234567803",
+      "sekolahAsal": "PKBM Sunan Gunung Jati (Paket B)",
+      "diterimaKelas": "XI",
+      "tanggalDiterima": "14 Juli 2025",
+      "namaAyah": "Bambang Sutrisno",
+      "namaIbu": "Yulianti",
+      "alamatOrtu": "Penggung Selatan, Kec. Harjamukti, Kota Cirebon",
+      "pekerjaanAyah": "Wiraswasta",
+      "pekerjaanIbu": "Wiraswasta",
+      "namaWali": "-",
+      "alamatWali": "-",
+      "pekerjaanWali": "-",
+      "waliKelas": "Rina Marlina, S.Pd",
+      "nipWaliKelas": "-",
+      "sakit": 0,
+      "izin": 0,
+      "alpa": 0,
+      "catatanWali": "Prestasi akademik dan kedisiplinan sangat baik. Terus kembangkan potensi keterampilan dan kewirausahaan.",
+      "ekskul": [
+        {
+          "nama": "Desain Grafis & Digital Marketing",
+          "predikat": "Sangat Baik",
+          "keterangan": "Sangat terampil membuat konten promosi digital secara mandiri."
+        }
+      ],
+      "grades": [
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Agama Islam dan Budi Pekerti",
+          "score": 87,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Pendidikan Agama Islam dan Budi Pekerti pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Pancasila",
+          "score": 86,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Pendidikan Pancasila pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Bahasa Indonesia",
+          "score": 88,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Bahasa Indonesia pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Matematika",
+          "score": 84,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Matematika pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Bahasa Inggris",
+          "score": 85,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Bahasa Inggris pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Sejarah",
+          "score": 86,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Sejarah pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Pendidikan Jasmani Olahraga dan Kesehatan",
+          "score": 88,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep PJOK pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Umum",
+          "name": "Seni",
+          "score": 85,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Seni pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Pilihan *)",
+          "name": "Sosiologi",
+          "score": 86,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Sosiologi pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Pilihan *)",
+          "name": "Ekonomi",
+          "score": 85,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Ekonomi pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Pilihan *)",
+          "name": "Geografi",
+          "score": 84,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Geografi pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Kelompok Mata Pelajaran Pilihan *)",
+          "name": "Informatika",
+          "score": 88,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Informatika pada kegiatan pembelajaran."
+        },
+        {
+          "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
+          "name": "Pemberdayaan",
+          "score": 87,
+          "desc": "Mampu mengembangkan potensi diri, literasi sosial, dan kolaborasi sesuai dimensi profil lulusan."
+        },
+        {
+          "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
+          "name": "Keterampilan",
+          "score": 88,
+          "desc": "Mampu menguasai keterampilan kewirausahaan dan teknologi terapan secara mandiri dan kreatif."
+        },
+        {
+          "group": "Muatan Lokal",
+          "name": "Muatan Lokal (Bahasa Cirebon)",
+          "score": 86,
+          "desc": "Menunjukkan penguasaan yang baik dalam memahami dan menerapkan konsep Muatan Lokal Bahasa Cirebon pada kegiatan pembelajaran."
+        }
+      ]
+    }
+  ]
+}
