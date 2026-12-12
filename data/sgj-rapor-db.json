@@ -1,6 +1,6 @@
 {
-  "updatedAt": 1797054734942,
-  "savedAtISO": "2026-12-12T05:52:15.861Z",
+  "updatedAt": 1797055230068,
+  "savedAtISO": "2026-12-12T06:00:56.440Z",
   "school": {
     "yayasan": "YAYASAN SUNAN GUNUNG JATI KOTA CIREBON",
     "namaSekolah": "PKBM Sunan Gunung Jati",
@@ -49,7 +49,7 @@
       "alamatWali": "-",
       "tanggalDiterima": "14 Juli 2025",
       "semester": "1 (Ganjil)",
-      "tahunPelajaran": "2025/2026",
+      "tahunPelajaran": "2026/2027",
       "waliKelas": "-",
       "nipWaliKelas": "-",
       "sakit": 0,
@@ -149,13 +149,13 @@
           "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
           "name": "Pemberdayaan",
           "nilai": 89,
-          "capaian": "Menunjukkan kepemimpinan, kemandirian belajar, dan penerapan dimensi profil lulusan yang sangat baik."
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pemberdayaan Fase E serta aktif dalam kegiatan belajar."
         },
         {
           "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
           "name": "Keterampilan",
           "nilai": 88,
-          "capaian": "Menguasai keterampilan vokasional/kewirausahaan terapan serta siap berkontribusi di masyarakat."
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Keterampilan Fase E serta aktif dalam kegiatan belajar."
         },
         {
           "group": "Muatan Lokal",
