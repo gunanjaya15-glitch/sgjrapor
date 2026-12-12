@@ -1,25 +1,25 @@
 {
-  "updatedAt": 1797054594649,
-  "savedAtISO": "2026-12-12T05:49:55.558Z",
+  "updatedAt": 1797054734942,
+  "savedAtISO": "2026-12-12T05:52:15.861Z",
   "school": {
     "yayasan": "YAYASAN SUNAN GUNUNG JATI KOTA CIREBON",
-    "namaSekolah": "PKBM SUNAN GUNUNG JATI KOTA CIREBON",
+    "namaSekolah": "PKBM Sunan Gunung Jati",
     "npsn": "P9945770",
     "noAhu": "No. AHU -0002350/AH.01.12 Tahun 2019",
     "skIjin": "421.9/4699/Disdik/2024",
-    "alamat": "Jln.Jend. Sudirman RT.03 RW.07 Penggung",
+    "alamat": "Jln.Jend. Sudirman RT.03 RW.07 Penggung. Kel. Kalijaga. Kec. Harjamukti.",
     "kelurahan": "Kalijaga",
     "kecamatan": "Harjamukti",
     "kabupaten": "Kota Cirebon",
     "provinsi": "Jawa Barat",
     "kodePos": "45144",
     "telepon": "-",
-    "website": "https://logopkbm.gt.tc",
-    "email": "pkbmsunangunungjaticirebon@gmail.com",
+    "website": "https://aipkbm.gt.tc",
+    "email": "pkbm.p9945770@gmail.com",
     "logoUrl": "https://logopkbm.gt.tc/pkbm.jpg",
     "kepalaNama": "GUNANJAYA, ST",
     "kepalaNip": "-",
-    "tempatTanggal": "Cirebon, 20 Desember 2025"
+    "tempatTanggal": "Cirebon, 20 Desember 2026"
   },
   "students": [
     {
@@ -50,7 +50,7 @@
       "tanggalDiterima": "14 Juli 2025",
       "semester": "1 (Ganjil)",
       "tahunPelajaran": "2025/2026",
-      "waliKelas": "",
+      "waliKelas": "-",
       "nipWaliKelas": "-",
       "sakit": 0,
       "izin": 0,
